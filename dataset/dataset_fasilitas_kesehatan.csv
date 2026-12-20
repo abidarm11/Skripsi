@@ -1,0 +1,89 @@
+nomor;alamat;nama;kecamatan;kategori;x;y
+1;Jalan Poros Bandara Baru Hasanuddin, Baji Mangngai, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;RSAU dr. Dody Sardjoto;Mandai;Rumah sakit;119.535.281;-5.071.734
+2;Jl. Poros Maros, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Puskesmas Mandai;Mandai;Puskesmas;1.195.582.745;-50.486.771
+3;Btn solindo blok im 13, Tenrigangkae, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Pustu Kelurahan Bontoa;Mandai;Puskesmas;1.195.596.602;-5.058.522.122
+4;Depan Pasar Batangase, Jl. Poros Makassar - Maros, Bontoa, Kec. Mandai, Kabupaten Maros, South Sulawesi 90552;Klinik Syamsinar Maros;Mandai;Klinik;1.195.553.769;-5.048.353.778
+5;Jl. Dakota. 1 Komplek TNI AU Lanud Sultan Hasanuddin, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Pratama Pataraja;Mandai;Klinik;1.195.517.775;-50.570.676
+6;Jl. Poros Makassar - Maros Maccopa No.KM.25, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Politeknik Penerbangan Makassar;Mandai;Klinik;1.195.662.653;-5.049.633.676
+7;Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Arifah Medika;Mandai;Klinik;1.195.662.136;-5.046.370.086
+8;Jl. Poros Kariango, Bonto Matene, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Pratama Baharuddin Lopa Lapas Maros;Mandai;Klinik;1.195.804.061;-5.063.761.473
+9;Perumahan Lagoosi, Bontoa, Kec. Mandai, Kabupaten Maros, South Sulawesi 90552;Klinik Pratama Asy Syifa;Mandai;Klinik;1.195.649.566;-5.045.465.135
+10;Jl. Poros Kariango No.3, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Bati Jaya;Mandai;Klinik;1.195.580.714;-5.052.618.147
+11;Jl. Poros Makassar - Maros No.39, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Andarista Medika Klinik;Mandai;Klinik;1.195.463.022;-5.049.349.261
+12;Jl. Poros Kariango No.21, Bonto Matene, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Praktek Mandiri Bidan Hj. Hasna Abbas;Mandai;Klinik;1.195.735.397;-5.062.222.549
+13;Pattontongan, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik dan Apotek Arizky;Mandai;Klinik;1.195.660.888;-5.098.071.358
+14;Jl. Poros Kariango, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Praktek Mandiri Bidan Nur Asia;Mandai;Klinik;1.195.630.195;-5.048.827.014
+15;Taman Bone, Dusun Tamarunang, Desa No.RT 001, Baji Mangngai, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Metasyifa;Mandai;Klinik;1.195.412.993;-5.086.132.011
+16;Jl. Mawar, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Bersalin Lucia;Mandai;Klinik;1.195.582.516;-5.056.259.556
+17;Jl. Poros Kariango, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Apotek Ratu Medika & Praktik dr. Widya Nurul Fatimah;Mandai;Klinik;1.195.569.112;-5.051.991.775
+18;Baji Mangngai, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Ayounee Ortho Clinic (drg. Wahyuni Madjid, Sp. Ort.);Mandai;Klinik;1.195.362.287;-5.068.104.424
+19;Jl. Poros Maros - Soppeng, Cempaniga, Kec. Camba, Kabupaten Maros, Sulawesi Selatan 90562;RSUD Camba;Camba;Rumah sakit;119.863.247;-49.111.878
+20;Puskesmas Gamba, Cempaniga, Kec. Camba, Kabupaten Maros, Sulawesi Selatan 90562;Puskesmas Camba;Camba;Puskesmas;1.198.410.978;-4.920.591.763
+21;Sawaru, Kec. Camba, Kabupaten Maros, Sulawesi Selatan 90562;Pustu Sawaru;Camba;Puskesmas;1.198.565.976;-492.609
+22;Jl. Poros Maros - Soppeng, Kalabbirang, Kec. Bantimurung, Kabupaten Maros, Sulawesi Selatan 90561;Puskesmas Bantimurung;Bantimurung;Puskesmas;119.651.682;-5.013.243.873
+23;Mangeloreng, Kec. Bantimurung, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Desa Mangeloreng;Bantimurung;Puskesmas;1.196.427.292;-4.972.929.621
+24;Jalan Bantimurung No.7, Minasa Baji, Kec. Bantimurung, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Minasa Baji;Bantimurung;Puskesmas;1.196.283.244;-5.008.667.049
+25;Baruga, Kec. Bantimurung, Kabupaten Maros, Sulawesi Selatan 90561;Klinik PT. Semen Bosowa Maros;Bantimurung;Klinik;1.196.325.563;-4.944.509.471
+26;Jl. Poros Bantimurung, Dusun Pattene, Minasa Baji, Kec. Bantimurung, Kabupaten Maros, Sulawesi Selatan 90561;Klinik dr. Susnari Ahmad;Bantimurung;Klinik;1.196.147.697;-5.005.705.587
+27;Jl. Mawar No.13, Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Puskesmas Turikale;Turikale;Puskesmas;1.195.695.026;-5.006.447.907
+28;Baji Pamai, Kec. Maros Baru, Kabupaten Maros, Sulawesi Selatan;Puskesmas Maros Baru;Maros Baru;Puskesmas;1.195.459.769;-4.989.173.813
+29;Tunikamaseang, Kec. Bontoa, Kabupaten Maros, Sulawesi Selatan 90554;Puskesmas Bontoa;Bontoa;Puskesmas;1.195.465.981;-49.369.982
+30;Pajukukang, Kec. Bontoa, Kabupaten Maros, Sulawesi Selatan 90554;Pustu Pajukukang;Bontoa;Puskesmas;1.195.281.723;-4.924.610.934
+31;Minasa Upa, Kec. Bontoa, Kabupaten Maros, Sulawesi Selatan 90554;Pustu Minasa Upa;Bontoa;Puskesmas;1.195.788.602;-4.915.552.663
+32;Sabila, Kec. Mallawa, Kabupaten Maros, Sulawesi Selatan 90563;Puskesmas Mallawa;Mallawa;Puskesmas;1.199.097.906;-4.860.246.951
+33;Lekopancing, Kec. Tanralili, Kabupaten Maros, Sulawesi Selatan 90553;Puskesmas Tanralili;Tanralili;Puskesmas;1.196.041.057;-5.112.950.686
+34;Jl. Poros Kariango depan Ktr No.69, Sudirman, Kec. Tanralili, Kabupaten Maros, Sulawesi Selatan 90553;Pustu Desa Sudirman;Tanralili;Puskesmas;1.195.912.296;-5.099.699.436
+35;Jl. Poros Kariango, Bontoa, Kec. Tanralili, Kabupaten Maros, Sulawesi Selatan 90552;Pustu Allaere;Tanralili;Puskesmas;119.614.849;-5.060.751
+36;Amarang, Borong, Kec. Tanralili, Kabupaten Maros, Sulawesi Selatan 90553;Klinik dan Apotek Kiara;Tanralili;Klinik;1.196.307.565;-5.064.444.246
+37;Bumi Cendana Indah No.6 Blok A, Lekopancing, Kec. Tanralili, Kabupaten Maros, Sulawesi Selatan 90553;Klinik dan Apotek H. Sunarso;Tanralili;Klinik;1.196.049.149;-5.104.710.123
+38;Jl. Raya Puri Pattene No.40, Temmapaduae, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Puskesmas Marusu;Marusu;Puskesmas;1.195.096.166;-5.062.614.028
+39;Nisombalia, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Pustu Mambue;Marusu;Puskesmas;119.495.772;-503.947.799
+40;Tellumpoccoe, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Pustu Tellumpoccoe;Marusu;Puskesmas;1.195.292.999;-5.032.895.826
+41;A'bulosibatang, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Pustu Abbulosibatang;Marusu;Puskesmas;1.195.095.635;-5.030.205.036
+42;Jl. Poros Makassar - Maros No.Km 47, Marumpa, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Transit Maros;Marusu;Klinik;1.195.373.072;-505.646.503
+43;Tellumpoccoe, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Bidan Praktek Swasta SAHARIA;Marusu;Klinik;1.195.303.075;-503.392.945
+44;Jl. Poros Makassar - Maros No.204B, Marumpa, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Pratama dr. Fendy Dwimartyono;Marusu;Klinik;1.195.261.565;-5.058.493.382
+45;BTN Griya Sinar Cendana blok C - 8, Tellumpoccoe, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90551;Bidan Praktek Deslia;Marusu;Klinik;1.195.298.138;-5.047.493.726
+46;Jl. Perumahan Rachita Garden 2, Temmapaduae, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Praktik Terapis Gigi dan Mulut (Muh. Alam);Marusu;Klinik;1.195.234.253;-5.042.680.912
+47;Marumpa, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Gigi Rahmat;Marusu;Klinik;1.195.275.342;-5.061.817.952
+48;Jl. Poros Makassar - Maros No.36, Marumpa, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Nuyu Dental Care;Marusu;Klinik;1.195.387.421;-5.055.730.898
+49;Jln. Griya BatasKota, Marumpa, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Praktek Dokter Gigi A3 Griya Batas Kota Maros;Marusu;Klinik;1.195.252.861;-5.062.000.628
+50;Jl. Griya Nur Azila No.51, Marumpa, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90552;Praktek Gigi Terapis Gigi dan Mulut;Marusu;Klinik;1.195.293.497;-5.059.693.063
+51;Jenetaesa, Kec. Simbang, Kabupaten Maros, Sulawesi Selatan 90561;Puskesmas Simbang;Simbang;Puskesmas;1.196.654.437;-5.021.912.916
+52;Sambueja, Kec. Simbang, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Desa Sambueja;Simbang;Puskesmas;1.196.744.302;-5.042.099.779
+53;Bonto Tallasa, Kec. Simbang, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Bonto Tallasa;Simbang;Puskesmas;1.195.988.767;-5.023.969.476
+54;Dusun Watangbengo RT 1/RW 1, Limpoccoe, Kec. Cenrana, Kabupaten Maros, Sulawesi Selatan;Puskesmas Cenrana;Cenrana;Puskesmas;1.197.701.373;-5.002.493.165
+55;Pucak, Kec. Tompobulu, Kabupaten Maros, Sulawesi Selatan 90561;Puskesmas Tompobulu;Tompobulu;Puskesmas;1.196.504.604;-5.142.348.361
+56;Tompobulu, Kec. Tompobulu, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Masale Tompobulu;Tompobulu;Puskesmas;119.683.179;-5.140.213.576
+57;Jl. Dusun Damma, Bonto Matinggi, Kec. Tompobulu, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Bontomatinggi;Tompobulu;Puskesmas;1.197.357.216;-5.139.926.635
+58;Bonto Manurung, Kec. Tompobulu, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Bontomanurung;Tompobulu;Puskesmas;119.779.907;-5.146.399
+59;Bonto Somba, Kec. Tompobulu, Kabupaten Maros, Sulawesi Selatan 90561;Pustu Bonto Somba;Tompobulu;Puskesmas;119.784.021;-5.128.356
+60;Jl. DR. Ratulangi, Allepolea, Kec. Lau, Kabupaten Maros, Sulawesi Selatan;Puskesmas Lau;Lau;Puskesmas;1.195.711.102;-4.974.103.621
+61;Jl. DR. Ratulangi No.58, Allepolea, Kec. Lau, Kabupaten Maros, Sulawesi Selatan 90512;Klinik PM Maros;Lau;Klinik;1.195.738.866;-4.988.407.227
+62;Allepolea, Kec. Lau, Kabupaten Maros, Sulawesi Selatan 90512;Praktek Umum Dokter H. A. Firman Jaya;Lau;Klinik;1.195.724.649;-4.980.731.538
+63;Desa Moncongloe, Jl. Poros Daya, Moncongloe, Moncongloe Bulu, Kec. Moncongloe, Kabupaten Maros, Sulawesi Selatan 90562;Puskesmas Moncongloe;Moncongloe;Puskesmas;1.195.409.914;-5.151.735.156
+64;Bonto Bunga, Kec. Moncongloe, Kabupaten Maros, Sulawesi Selatan 90562;Pustu Bonto Bunga;Moncongloe;Puskesmas;1.195.471.528;-5.132.511.886
+65;Jl. Bontorea, Bonto Marannu, Kec. Moncongloe, Kabupaten Maros, Sulawesi Selatan 90562;Klinik YHS (Yakin Hidup Sehat);Moncongloe;Klinik;1.195.669.984;-5.128.317.662
+66;Jl. Poros Pammanjengan, Moncongloe, Kec. Moncong Loe, Kabupaten Maros, Sulawesi Selatan 90562;Klinik Neoni Medika;Moncongloe;Klinik;1.195.252.275;-5.141.778.567
+67;Jl. Poros Makassar - Maros, Pai, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;RSUD dr. La Palaloi;Turikale;Rumah sakit;119.571.574;-5.029.049.728
+68;Bori Bellaya, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90512;Pustu Boribelayya;Turikale;Puskesmas;1.195.894.775;-5.004.252.233
+69;Jl. Kaemba, Pabentengang, Kec. Marusu, Kabupaten Maros, Sulawesi Selatan 90551;Praktek Mandiri Bidan Rasni, S.ST., M.Keb;Marusu;Klinik;1.195.706.218;-5.027.314.065
+70;Jl. Bahagia No.7, Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Klinik Setia Kawan;Turikale;Klinik;1.195.715.367;-5.004.099.878
+71;Jl. Poros Makassar - Maros No.27, Taroada, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Fatmawati Medical Clinic;Turikale;Klinik;119.565.581;-5.043.710.069
+72;Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Klinik Hj. St. Hudaya;Turikale;Klinik;1.195.718.989;-5.006.491.355
+73;Jl. Jend. Sudirman, Pettuadae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Klinik Gigi Maros Dental Care;Turikale;Klinik;1.195.722.862;-5.020.409.674
+74;Turikale, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Klinik Anindhita;Turikale;Klinik;1.195.886.113;-5.004.561.894
+75;Jl. Crisant No.5, Pettuadae, Turikale, Kabupaten Maros, South Sulawesi 90516;Klinik Pratama Terpadu;Turikale;Klinik;1.195.760.611;-5.014.523.344
+76;Jl. Azalea, Pettuadae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Hana Medica Clinic;Turikale;Klinik;119.575.882;-5.012.930.724
+77;Adatongeng, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Klinik Pak Ahmad;Turikale;Klinik;1.195.679.612;-5.025.957.349
+78;Jl. DR. Ratulangi, Baju Bodoa, Kec. Maros Baru, Kabupaten Maros, Sulawesi Selatan 90512;Klinik Utama Mitra Medica Mandiri;Maros Baru;Klinik;1.195.731.883;-499.526.912
+79;Adatongeng, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Klinik Bidan Endang Tumalia;Turikale;Klinik;1.195.712.889;-5.026.200.395
+80;Jl. Poros Makassar - Maros No.19, Adatongeng, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Klinik Syam Yapenas;Turikale;Klinik;1.195.702.461;-5.027.293.367
+81;Jl. Ps. Ikan, Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Klinik Praktek Mandiri dr. H. Mohammad Arid Setia Budi;Turikale;Klinik;119.583.817;-5.002.874.184
+82;Taroada, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Hay Dental Orthodontic & Aesthetic Care;Turikale;Klinik;1.195.726.601;-503.612.452
+83;Jl. Al Badaruddin Dg. Lira No.6, Turikale, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Praktek Dokter Gigi Andi Amelia Faridah;Turikale;Klinik;1.195.721.223;-5.004.701.842
+84;Jl. Azalea Kompleks Terminal Maros No.4, Pettuadae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90516;Azalea Dental Care;Turikale;Klinik;1.195.759.261;-5.011.514.269
+85;Jl. Cemara No.17, Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;AR dent, Maros;Turikale;Klinik;1.195.727.652;-5.006.753.388
+86;Jl. Kemiri No.17, Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Praktek Mandiri Dokter Hj. Ramlah Achmad M. Kes;Turikale;Klinik;1.195.716.735;-5.007.369.454
+87;Alliritengae, Kec. Turikale, Kabupaten Maros, Sulawesi Selatan 90511;Praktik Mandiri dr. Hj. Sitti Maryam Haba, M.Kes;Turikale;Klinik;1.195.729.469;-5.007.801.947
+88;Jl. Poros Kariango, Bontoa, Kec. Mandai, Kabupaten Maros, Sulawesi Selatan 90552;Klinik Syahrina;Mandai;Klinik;1.195.550.305;-5.050.229.803
