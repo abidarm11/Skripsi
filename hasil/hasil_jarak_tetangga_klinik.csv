@@ -1,0 +1,53 @@
+No;Faskes_Asal;Tetangga_Terdekat;Jarak_di_Meter;Jarak_di_Km
+1;Klinik Syamsinar Maros;Klinik Syahrina;211.11;0.2111
+2;Klinik Pratama Pataraja;Klinik Bersalin Lucia;723.88;0.7239
+3;Klinik Politeknik Penerbangan Makassar;Klinik Arifah Medika;361.16;0.3612
+4;Klinik Arifah Medika;Klinik Pratama Asy Syifa;171.7;0.1717
+5;Klinik Pratama Baharuddin Lopa Lapas Maros;Praktek Mandiri Bidan Hj. Hasna Abbas;780.66;0.7807
+6;Klinik Pratama Asy Syifa;Klinik Arifah Medika;171.7;0.1717
+7;Klinik Bati Jaya;Apotek Ratu Medika & Praktik dr. Widya Nurul Fatimah;146.2;0.1462
+8;Andarista Medika Klinik;Klinik Syahrina;973.34;0.9733
+9;Praktek Mandiri Bidan Hj. Hasna Abbas;Klinik Pratama Baharuddin Lopa Lapas Maros;780.66;0.7807
+10;Klinik dan Apotek Arizky;Metasyifa;3051.19;30.512
+11;Praktek Mandiri Bidan Nur Asia;Klinik Politeknik Penerbangan Makassar;371.04;0.371
+12;Metasyifa;Ayounee Ortho Clinic (drg. Wahyuni Madjid, Sp. Ort.);2072.52;20.725
+13;Klinik Bersalin Lucia;Klinik Bati Jaya;403.41;0.4034
+14;Apotek Ratu Medika & Praktik dr. Widya Nurul Fatimah;Klinik Bati Jaya;146.2;0.1462
+15;Ayounee Ortho Clinic (drg. Wahyuni Madjid, Sp. Ort.);Klinik Gigi Rahmat;1189.29;11.893
+16;Klinik Syahrina;Klinik Syamsinar Maros;211.11;0.2111
+17;Klinik PT. Semen Bosowa Maros;Klinik dr. Susnari Ahmad;7053.43;70.534
+18;Klinik dr. Susnari Ahmad;Klinik Anindhita;2905.5;29.055
+19;Klinik dan Apotek Kiara;Klinik dan Apotek H. Sunarso;5298.44;52.984
+20;Klinik dan Apotek H. Sunarso;Klinik dan Apotek Arizky;4369.94;43.699
+21;Klinik Transit Maros;Nuyu Dental Care;178.73;0.1787
+22;Klinik Bidan Praktek Swasta SAHARIA;Praktik Terapis Gigi dan Mulut (Muh. Alam);1233.19;12.332
+23;Klinik Pratama dr. Fendy Dwimartyono;Praktek Gigi Terapis Gigi dan Mulut;378.34;0.3783
+24;Bidan Praktek Deslia;Praktik Terapis Gigi dan Mulut (Muh. Alam);886.58;0.8866
+25;Praktik Terapis Gigi dan Mulut (Muh. Alam);Bidan Praktek Deslia;886.58;0.8866
+26;Klinik Gigi Rahmat;Praktek Dokter Gigi A3 Griya Batas Kota Maros;250.25;0.2502
+27;Nuyu Dental Care;Klinik Transit Maros;178.73;0.1787
+28;Praktek Dokter Gigi A3 Griya Batas Kota Maros;Klinik Gigi Rahmat;250.25;0.2502
+29;Praktek Gigi Terapis Gigi dan Mulut;Klinik Gigi Rahmat;309.6;0.3096
+30;Klinik PM Maros;Klinik Utama Mitra Medica Mandiri;763.21;0.7632
+31;Praktek Umum Dokter H. A. Firman Jaya;Klinik PM Maros;863.84;0.8638
+32;Klinik YHS (Yakin Hidup Sehat);Klinik dan Apotek Arizky;3348.27;33.483
+33;Klinik Neoni Medika;Klinik YHS (Yakin Hidup Sehat);4867.57;48.676
+34;Praktek Mandiri Bidan Rasni, S.ST., M.Keb;Klinik Syam Yapenas;41.75;0.0418
+35;Klinik Setia Kawan;Praktek Dokter Gigi Andi Amelia Faridah;93.05;0.0931
+36;Fatmawati Medical Clinic;Klinik Pratama Asy Syifa;206.19;0.2062
+37;Klinik Hj. St. Hudaya;Praktek Mandiri Dokter Hj. Ramlah Achmad M. Kes;100.33;0.1003
+38;Klinik Gigi Maros Dental Care;Klinik Bidan Endang Tumalia;650.23;0.6502
+39;Klinik Anindhita;Klinik Praktek Mandiri dr. H. Mohammad Arid Setia Budi;563.83;0.5638
+40;Klinik Pratama Terpadu;Hana Medica Clinic;177.34;0.1773
+41;Hana Medica Clinic;Azalea Dental Care;156.81;0.1568
+42;Klinik Pak Ahmad;Klinik Syam Yapenas;293.49;0.2935
+43;Klinik Utama Mitra Medica Mandiri;Klinik PM Maros;763.21;0.7632
+44;Klinik Bidan Endang Tumalia;Praktek Mandiri Bidan Rasni, S.ST., M.Keb;143.75;0.1438
+45;Klinik Syam Yapenas;Praktek Mandiri Bidan Rasni, S.ST., M.Keb;41.75;0.0418
+46;Klinik Praktek Mandiri dr. H. Mohammad Arid Setia Budi;Klinik Anindhita;563.83;0.5638
+47;Hay Dental Orthodontic & Aesthetic Care;Praktek Mandiri Bidan Rasni, S.ST., M.Keb;1000.77;10.008
+48;Praktek Dokter Gigi Andi Amelia Faridah;Klinik Setia Kawan;93.05;0.0931
+49;Azalea Dental Care;Hana Medica Clinic;156.81;0.1568
+50;AR dent, Maros;Klinik Hj. St. Hudaya;100.41;0.1004
+51;Praktek Mandiri Dokter Hj. Ramlah Achmad M. Kes;Klinik Hj. St. Hudaya;100.33;0.1003
+52;Praktik Mandiri dr. Hj. Sitti Maryam Haba, M.Kes;AR dent, Maros;117.76;0.1178

@@ -1,0 +1,34 @@
+No;Faskes_Asal;Tetangga_Terdekat;Jarak_di_Meter;Jarak_di_Km
+1;Puskesmas Mandai;Pustu Kelurahan Bontoa;1100.14;11.001
+2;Pustu Kelurahan Bontoa;Puskesmas Mandai;1100.14;11.001
+3;Puskesmas Camba;Pustu Sawaru;1824.98;1.825
+4;Pustu Sawaru;Puskesmas Camba;1824.98;1.825
+5;Puskesmas Bantimurung;Puskesmas Simbang;1803.45;18.034
+6;Pustu Desa Mangeloreng;Pustu Minasa Baji;4265.41;42.654
+7;Pustu Minasa Baji;Puskesmas Bantimurung;2641.01;2.641
+8;Puskesmas Turikale;Pustu Boribelayya;2229.81;22.298
+9;Puskesmas Maros Baru;Puskesmas Turikale;3235.45;32.355
+10;Puskesmas Bontoa;Pustu Pajukukang;2461.66;24.617
+11;Pustu Pajukukang;Puskesmas Bontoa;2461.66;24.617
+12;Pustu Minasa Upa;Puskesmas Bontoa;4295.32;42.953
+13;Puskesmas Mallawa;Pustu Sawaru;9379.56;93.796
+14;Puskesmas Tanralili;Pustu Desa Sudirman;2047.17;20.472
+15;Pustu Desa Sudirman;Puskesmas Tanralili;2047.17;20.472
+16;Pustu Allaere;Pustu Bonto Tallasa;4439.13;44.391
+17;Puskesmas Marusu;Pustu Mambue;2985.37;29.854
+18;Pustu Mambue;Pustu Abbulosibatang;1842.35;18.424
+19;Pustu Tellumpoccoe;Pustu Abbulosibatang;2210.02;2.21
+20;Pustu Abbulosibatang;Pustu Mambue;1842.35;18.424
+21;Puskesmas Simbang;Puskesmas Bantimurung;1803.45;18.034
+22;Pustu Desa Sambueja;Puskesmas Simbang;2446.33;24.463
+23;Pustu Bonto Tallasa;Pustu Boribelayya;2418.23;24.182
+24;Puskesmas Cenrana;Pustu Desa Sambueja;11489.99;11.49
+25;Puskesmas Tompobulu;Pustu Masale Tompobulu;3637.82;36.378
+26;Pustu Masale Tompobulu;Puskesmas Tompobulu;3637.82;36.378
+27;Pustu Bontomatinggi;Pustu Bontomanurung;4954.78;49.548
+28;Pustu Bontomanurung;Pustu Bonto Somba;2048.32;20.483
+29;Pustu Bonto Somba;Pustu Bontomanurung;2048.32;20.483
+30;Puskesmas Lau;Puskesmas Maros Baru;3249.46;32.495
+31;Puskesmas Moncongloe;Pustu Bonto Bunga;2234.15;22.341
+32;Pustu Bonto Bunga;Puskesmas Moncongloe;2234.15;22.341
+33;Pustu Boribelayya;Puskesmas Turikale;2229.81;22.298
